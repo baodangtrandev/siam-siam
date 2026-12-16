@@ -1,7 +1,7 @@
 // Dữ liệu cho cuốn menu tương tác: danh sách trang ảnh, chương, hotspot và câu chuyện món ăn.
 // Ảnh trang được tách từ các file PDF (rộng 1600px):
 //   menu-page-XX.webp  : "Menu Siam Full.pdf" (A4 đứng, 1600x2263)
-//   drink-page-XX.webp : "Drink Menu 25x25.pdf" trang 3-8 (vuông, 1600x1600)
+//   drink-page-XX.webp : "Drink Menu 25x25 đã sửa.pdf" trang 4-11 (vuông, 1600x1600)
 //   chay-page-XX.webp  : "menu chay.pdf" (đứng, 1600x2399)
 // Số trang hiển thị (1..MENU_PAGE_COUNT) là thứ tự trong cuốn menu online, KHÁC số trong tên file.
 
@@ -44,7 +44,7 @@ const chapterDefinitions: ChapterDefinition[] = [
   { id: "hoang-gia", title: "Hương Vị Hoàng Gia", subtitle: "Royal Selection", pages: main(3, 14) },
   { id: "chay", title: "Món Chay", subtitle: "Vegetarian", pages: pagesOf("chay", [1], VEGETARIAN_RATIO) },
   { id: "trang-mieng", title: "Tráng Miệng", subtitle: "Desserts", pages: main(39, 40) },
-  { id: "nuoc", title: "Nước", subtitle: "Drinks", pages: pagesOf("drink", range(1, 6), SQUARE_RATIO) },
+  { id: "nuoc", title: "Nước", subtitle: "Drinks", pages: pagesOf("drink", range(1, 8), SQUARE_RATIO) },
   { id: "lien-he", title: "Liên Hệ", subtitle: "Contact", pages: main(41, 42) },
 ]
 
